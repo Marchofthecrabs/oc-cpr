@@ -1,156 +1,167 @@
 {
   "First Aid And Abet": {
-    "Picklock": 1,
-    "Decoy": 1,
-    "Pickpocket": 1
+    "Picklock": 65,
+    "Decoy": 65,
+    "Pickpocket": 65
   },
   "Mob Mentality": {
-    "Looter #1": 1,
-    "Looter #2": 1,
-    "Looter #3": 1,
-    "Looter #4": 1
+    "Looter #1": 65,
+    "Looter #2": 65,
+    "Looter #3": 65,
+    "Looter #4": 65
   },
   "Pet Project": {
-    "Kidnapper": 1,
-    "Muscle": 1,
-    "Picklock": 1
+    "Kidnapper": 65,
+    "Muscle": 65,
+    "Picklock": 65
+  },
+  "Disorderly Conduct": {
+    "Vandal": 65,
+    "Arsonist": 65,
+    "Muscle": 65,
+    "Looter": 65
   },
   "Thou Shalt Not Steal": {
-    "Thief": 1,
-    "Pickpocket": 1,
-    "Picklock": 1
+    "Thief": 65,
+    "Pickpocket": 65,
+    "Picklock": 65
   },
   "Cash Me If You Can": {
-    "Thief #1": 1,
-    "Thief #2": 1,
-    "Lookout": 1
+    "Thief #1": 65,
+    "Thief #2": 65,
+    "Lookout": 65
   },
   "Best Of The Lot": {
-    "Picklock": 1,
-    "Car Thief": 1,
-    "Muscle": 1,
-    "Imitator": 1
+    "Picklock": 65,
+    "Car Thief": 65,
+    "Muscle": 65,
+    "Imitator": 65
   },
   "Smoke and Wing Mirrors": {
     "Car Thief": 65,
     "Imitator": 65,
-    "Hustler #1": 50,
-    "Hustler #2": 50
+    "Hustler #1": 65,
+    "Hustler #2": 65
   },
   "Market Forces": {
-    "Enforcer": 50,
+    "Enforcer": 65,
     "Negotiator": 65,
     "Lookout": 65,
-    "Arsonist": 50,
-    "Muscle": 50
+    "Arsonist": 65,
+    "Muscle": 65
   },
   "Gaslight the Way": {
-    "Imitator #1": 50,
+    "Imitator #1": 65,
     "Imitator #2": 65,
     "Imitator #3": 65,
-    "Looter #1": 50,
-    "Looter #2": 50,
-    "Looter #3": 50
+    "Looter #1": 65,
+    "Looter #2": 65,
+    "Looter #3": 65
+  },
+  "Earn Your Stripes": {
+    "Picklock": 65,
+    "Muscle": 65,
+    "Cat Burglar": 65,
+    "Hunter": 65
   },
   "Snow Blind": {
     "Hustler": 65,
-    "Imitator": 60,
-    "Muscle #1": 50,
-    "Muscle #2": 50
+    "Imitator": 65,
+    "Muscle #1": 65,
+    "Muscle #2": 65
   },
   "Plucking The Lotus Petal": {
-    "Robber #1": 60,
-    "Hustler": 60,
+    "Robber #1": 65,
+    "Hustler": 65,
     "Robber #2": 65,
-    "Muscle": 70
+    "Muscle": 65
   },
   "Stage Fright": {
-    "Enforcer": 55,
+    "Enforcer": 65,
     "Muscle #1": 65,
-    "Muscle #2": 55,
-    "Muscle #3": 55,
-    "Lookout": 55,
+    "Muscle #2": 65,
+    "Muscle #3": 65,
+    "Lookout": 65,
     "Sniper": 65
   },
   "Guardian Ángels": {
-    "Engineer": 50,
-    "Enforcer": 55,
-    "Hustler": 60
+    "Engineer": 65,
+    "Enforcer": 65,
+    "Hustler": 65
   },
   "Counter Offer": {
-    "Engineer": 50,
-    "Hacker": 55,
-    "Looter": 50,
-    "Picklock": 55,
-    "Robber": 55,
-    "test": 20
+    "Engineer": 65,
+    "Hacker": 65,
+    "Looter": 65,
+    "Picklock": 65,
+    "Robber": 65
   },
   "No Reserve": {
-    "Car Thief": 55,
+    "Car Thief": 65,
     "Techie": 65,
-    "Engineer": 55
+    "Engineer": 65
   },
   "Honey Trap": {
-    "Enforcer": 55,
-    "Muscle #1": 60,
+    "Enforcer": 65,
+    "Muscle #1": 65,
     "Muscle #2": 65
   },
   "Bidding War": {
-    "Robber #1": 55,
+    "Robber #1": 65,
     "Driver": 65,
-    "Robber #2": 55,
+    "Robber #2": 65,
     "Robber #3": 65,
-    "Bomber #1": 55,
-    "Bomber #2": 55
+    "Bomber #1": 65,
+    "Bomber #2": 65
   },
   "Leave No Trace": {
-    "Techie": 60,
-    "Negotiator": 60,
+    "Techie": 65,
+    "Negotiator": 65,
     "Imitator": 65
   },
   "Dish It Out": {
-    "Muscle": 60,
-    "Engineer": 60,
+    "Muscle": 65,
+    "Engineer": 65,
     "Saboteur #1": 65,
     "Assassin": 65,
     "Saboteur #2": 65
   },
   "Sneaky Git Grab": {
-    "Pickpocket": 55,
-    "Techie": 60,
-    "Hacker": 55,
-    "Imitator": 50
+    "Pickpocket": 65,
+    "Techie": 65,
+    "Hacker": 65,
+    "Imitator": 65
   },
   "Blast From The Past": {
-    "Picklock #1": 55,
-    "Hacker": 55,
-    "Engineer": 65,
-    "Bomber": 60,
-    "Muscle": 65,
-    "Picklock #2": 55
+    "Picklock #1": 65,
+    "Hacker": 65,
+    "Engineer": 72,
+    "Bomber": 72,
+    "Muscle": 75,
+    "Picklock #2": 1
   },
   "Window Of Opportunity": {
-    "Engineer": 55,
-    "Looter #1": 60,
-    "Looter #2": 60,
-    "Muscle #1": 60,
-    "Muscle #2": 55
+    "Engineer": 66,
+    "Looter #1": 68,
+    "Looter #2": 72,
+    "Muscle #1": 70,
+    "Muscle #2": 67
   },
   "Cleared For Takeoff": {
-    "Assassin": 60,
-    "Imitator": 60,
-    "Interrogator": 60,
-    "Lookout": 60,
-    "Pickpocket": 60,
-    "Techie": 60
+    "Assassin": 65,
+    "Imitator": 65,
+    "Interrogator": 65,
+    "Lookout": 65,
+    "Pickpocket": 65,
+    "Techie": 65
   },
   "Break The Bank": {
-    "Robber": 65,
-    "Muscle #1": 65,
-    "Muscle #2": 65,
-    "Thief #1": 65,
-    "Muscle #3": 65,
-    "Thief #2": 65
+    "Robber": 64,
+    "Muscle #1": 64,
+    "Muscle #2": 64,
+    "Thief #1": 60,
+    "Muscle #3": 70,
+    "Thief #2": 70
   },
   "Ship Happens": {
     "Assassin": 65,
@@ -160,22 +171,58 @@
     "Spy": 65
   },
   "Clinical Precision": {
-    "Cat Burglar": 65,
-    "Cleaner": 65,
-    "Imitator": 65,
-    "Assassin": 65
+    "Cat Burglar": 69,
+    "Cleaner": 69,
+    "Imitator": 73,
+    "Assassin": 68
   },
   "Stacking the Deck": {
-    "Cat Burglar": 60,
+    "Cat Burglar": 70,
     "Driver": 60,
-    "Hacker": 55,
-    "Impersonator": 60
+    "Hacker": 68,
+    "Imitator": 70
+  },
+  "Lock Stock": {
+    "Assassin": 65,
+    "Smuggler": 65,
+    "Hacker": 65,
+    "Muscle #1": 65,
+    "Muscle #2": 65
+  },
+  "Manifest Cruelty": {
+    "Hacker": 65,
+    "Interrogator": 65,
+    "Reviver": 65,
+    "Cat Burglar": 65
   },
   "Ace in the Hole": {
-    "Imitator": 55,
-    "Muscle #1": 55,
-    "Muscle #2": 55,
-    "Hacker": 60,
-    "Driver": 55
+    "Imitator": 65,
+    "Muscle #1": 65,
+    "Muscle #2": 65,
+    "Hacker": 65,
+    "Driver": 65
+  },
+  "Gone Fission": {
+    "Hijacker": 65,
+    "Engineer": 65,
+    "Pickpocket": 65,
+    "Imitator": 65,
+    "Bomber": 65
+  },
+  "Hostile Takeover": {
+    "Hacker": 65,
+    "Engineer": 65,
+    "Cat Burglar": 65,
+    "Kidnapper": 65,
+    "Negotiator": 65,
+    "Muscle": 65
+  },
+  "Crane Reaction": {
+    "Sniper": 65,
+    "Lookout": 65,
+    "Engineer": 65,
+    "Bomber": 65,
+    "Muscle #1": 65,
+    "Muscle #2": 65
   }
 }
