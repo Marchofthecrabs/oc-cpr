@@ -138,7 +138,7 @@
     "Engineer": 72,
     "Bomber": 72,
     "Muscle": 75,
-    "Picklock #2": 1
+    "Picklock #2": 50
   },
   "Window Of Opportunity": {
     "Engineer": 66,
@@ -159,7 +159,7 @@
     "Robber": 64,
     "Muscle #1": 64,
     "Muscle #2": 64,
-    "Thief #1": 60,
+    "Thief #1": 50,
     "Muscle #3": 70,
     "Thief #2": 70
   },
@@ -172,7 +172,7 @@
   },
   "Clinical Precision": {
     "Cat Burglar": 69,
-    "Cleaner": 69,
+    "Cleaner": 70,
     "Imitator": 73,
     "Assassin": 68
   },
